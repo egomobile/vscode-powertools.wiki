@@ -19,7 +19,7 @@ Does a HTTP `DELETE` request and returns the data directly, if status code is le
 
 ```javascript
 // body and headers are optional
-const responseData = await $delete('https://api.example.com/getFoo', "This is a string body", {
+const responseData = await $delete('https://api.example.com/getFoo', 'This is a string body', {
     'x-my-header1': 'tm+mk'
 });
 ```
@@ -41,7 +41,7 @@ Does a HTTP `PATCH` request and returns the data directly, if status code is les
 
 ```javascript
 // body and headers are optional
-const responseData = await $patch('https://api.example.com/getFoo', "This is a string body", {
+const responseData = await $patch('https://api.example.com/getFoo', 'This is a string body', {
     'x-my-header1': 'tm+mk'
 });
 ```
@@ -53,7 +53,7 @@ Does a HTTP `POST` request and returns the data directly, if status code is less
 ```javascript
 // body and headers are optional
 const responseData = await $post('https://api.example.com/getFoo',
-    Buffer.from("This is a binary body", "utf8")
+    Buffer.from('This is a binary body', 'utf8')
 , {
     'x-my-header1': 'tm+mk'
 });
@@ -66,7 +66,7 @@ Does a HTTP `PUT` request and returns the data directly, if status code is less 
 ```javascript
 // body and headers are optional
 const responseData = await $put('https://api.example.com/getFoo',
-    Buffer.from("This is a binary body", "utf8")
+    Buffer.from('This is a binary body', 'utf8')
 , {
     'x-my-header1': 'tm+mk'
 });
