@@ -174,7 +174,7 @@ const myValue = $val('myValue');
 // set value
 //
 // (undefined) would unset the value
-$val('myValue', 5979);
+await $val('myValue', 5979);
 ```
 
 ## Modules
