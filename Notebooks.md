@@ -17,6 +17,8 @@ To create a new notebook, simple create a blank file with a `.egobook` extension
 
 ### $csv( csvData, delimiter = ';', newLine = '\n' )
 
+Handles data as string and add a HTML tables of the data, if it returned.
+
 ```javascript
 // https://support.staffbase.com/hc/de/articles/360007108391-Beispiele-f%C3%BCr-CSV-Dateien
 const csvData = `Username; Identifier;First name;Last name
@@ -24,10 +26,9 @@ booker12;9012;Rachel;Booker
 grey07;2070;Laura;Grey
 johnson81;4081;Craig;Johnson
 jenkins46;9346;Mary;Jenkins
-smith79;5079;Jamie;Smith
-`;
+smith79;5079;Jamie;Smith`;
 
-return $csv(csvData);
+return $csv(csvData);  // must be returned, if it should be displayed
 ```
 
 ### $delete( url, data?, headers? )
