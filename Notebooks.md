@@ -92,7 +92,7 @@ const responseData = await $put('https://api.example.com/getFoo',
 
 ### $request( method, url, ...args )
 
-Does a HTTP request returns an [AxiosResponse](https://github.com/axios/axios#response-schema).
+Does a HTTP request and returns an [AxiosResponse](https://github.com/axios/axios#response-schema).
 
 ```javascript
 // headers are optional
