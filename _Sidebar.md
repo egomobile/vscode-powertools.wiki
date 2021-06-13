@@ -14,6 +14,7 @@
   * [Icons](Icons)
   * [Import Settings](Import%20Settings)
   * [Jobs](Jobs)
+  * [Notebooks](Notebooks)
   * [Scripts](Scripts)
   * [Startups](Startups)
   * [Tools](Tools)
