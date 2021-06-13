@@ -13,18 +13,77 @@ _Power Tools_ uses the `.egobook` extension for its own notebook files.
 
 ## Functions
 
+### $delete( url, data?, headers? )
+
+Does a HTTP `DELETE` request and returns the data directly, if status code is less than 400.
+
+```javascript
+// body and headers are optional
+const responseData = await $delete('https://api.example.com/getFoo', "This is a string body", {
+    'x-my-header1': 'tm+mk'
+});
+```
+
+### $get( url, headers? )
+
+Does a HTTP `GET` request and returns the data directly, if status code is less than 400.
+
+```javascript
+// headers are optional
+const responseData = await $get('https://api.example.com/getFoo', {
+    'x-my-header1': 'tm+mk'
+});
+```
+
+### $patch( url, data?, headers? )
+
+Does a HTTP `PATCH` request and returns the data directly, if status code is less than 400.
+
+```javascript
+// body and headers are optional
+const responseData = await $patch('https://api.example.com/getFoo', "This is a string body", {
+    'x-my-header1': 'tm+mk'
+});
+```
+
+### $post( url, data?, headers? )
+
+Does a HTTP `POST` request and returns the data directly, if status code is less than 400.
+
+```javascript
+// body and headers are optional
+const responseData = await $post('https://api.example.com/getFoo',
+    Buffer.from("This is a binary body", "utf8")
+, {
+    'x-my-header1': 'tm+mk'
+});
+```
+
+### $put( url, data?, headers? )
+
+Does a HTTP `PUT` request and returns the data directly, if status code is less than 400.
+
+```javascript
+// body and headers are optional
+const responseData = await $put('https://api.example.com/getFoo',
+    Buffer.from("This is a binary body", "utf8")
+, {
+    'x-my-header1': 'tm+mk'
+});
+```
+
 ### $request( method, url, ...args )
 
 Does a HTTP request returns an [AxiosResponse](https://github.com/axios/axios#response-schema).
 
 ```javascript
 // headers are optional
-const response1 = await $request('GET', {
+const response1 = await $request('GET', 'https://api.example.com/getFoo', {
     'x-my-header1': 'tm+mk'
 });
 
 // headers and body are optional
-const response2 = await $request('POST', {
+const response2 = await $request('POST', 'https://api.example.com/postBar', {
     'bodyProp1': 5979,
     'bodyProp2': '23979'
 }, {
