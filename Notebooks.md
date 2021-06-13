@@ -91,6 +91,32 @@ const response2 = await $request('POST', 'https://api.example.com/postBar', {
 });
 ```
 
+### $setMarkdown( md )
+
+Sets [Markdown](https://github.com/showdownjs/showdown) content, by converting it to HTML output.
+
+```javascript
+$setMarkdown(`# My output
+
+As GitHub markdown`);
+```
+
+### $setHTML( html )
+
+Sets HTML output.
+
+```javascript
+$setHtml('My output as <em><strong>HTML</strong></em>');
+```
+
+### $setText( text )
+
+Sets text output.
+
+```javascript
+$setText('My output as text');
+```
+
 ### $str( val )
 
 Converts any value to a string, that is not `(null)` and not `(undefined)`.
