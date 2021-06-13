@@ -183,6 +183,7 @@ await $val('myValue', 5979);
 | ---- | ---- |
 | `_` | [lodash](https://lodash.com/) |
 | `$axios` | [axios](https://www.npmjs.com/package/axios) |
+| `$fs` | [fs-extra](https://github.com/jprichardson/node-fs-extra) |
 | `$helpers` | [vscode-helpers](https://github.com/mkloubert/vscode-helpers) |
 | `$moment` | [Moment.js](https://momentjs.com) |
 | `$vscode` | [Visual Studio Code API](https://code.visualstudio.com/api/references/vscode-api) |
