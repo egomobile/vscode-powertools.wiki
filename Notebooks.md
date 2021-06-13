@@ -109,6 +109,16 @@ const response2 = await $request('POST', 'https://api.example.com/postBar', {
 });
 ```
 
+### $require( module )
+
+Includes a module from the extension context, what means, that you can use any module, which is shipped with the extension.
+
+```javascript
+const moment = $require('moment');
+
+const now = moment();
+```
+
 ### $setMarkdown( md )
 
 Sets [Markdown](https://github.com/showdownjs/showdown) content, by converting it to HTML output.
