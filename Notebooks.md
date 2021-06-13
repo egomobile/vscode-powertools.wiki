@@ -101,6 +101,27 @@ $str(null);  // ''
 $str(undefined);  // ''
 ```
 
+### $unset( name )
+
+Unsets a value, which is stored as metadata in the notebook.
+
+```javascript
+$unset('myValue');
+```
+
+### $val( name, newValue? )
+
+Gets or sets a value, which should be stored as metadata in the notebook.
+
+```javascript
+// get value
+const myValue = $val('myValue');
+
+// set value
+// (undefined) will unset the value
+$val('myValue', 5979);
+```
+
 ## Modules
 
 | Name | Description |
