@@ -6,12 +6,29 @@ Since version [1.57](https://code.visualstudio.com/updates/v1_57#_notebook-api),
 
 _Power Tools_ uses the `.egobook` extension for its own notebook files.
 
+To create a new notebook, simple create a blank file with a `.egobook` extension.
+
 ## Supported languages
 
 * [JavaScript](https://nodejs.org/) (default)
 * [CoffeeScript]()
 
 ## Functions
+
+### $csv( csvData, delimiter = ';', newLine = '\n' )
+
+```javascript
+// https://support.staffbase.com/hc/de/articles/360007108391-Beispiele-f%C3%BCr-CSV-Dateien
+const csvData = `Username; Identifier;First name;Last name
+booker12;9012;Rachel;Booker
+grey07;2070;Laura;Grey
+johnson81;4081;Craig;Johnson
+jenkins46;9346;Mary;Jenkins
+smith79;5079;Jamie;Smith
+`;
+
+return $csv(csvData);
+```
 
 ### $delete( url, data?, headers? )
 
