@@ -172,7 +172,8 @@ Gets or sets a value, which should be stored as metadata in the notebook.
 const myValue = $val('myValue');
 
 // set value
-// (undefined) will unset the value
+//
+// (undefined) would unset the value
 $val('myValue', 5979);
 ```
 
