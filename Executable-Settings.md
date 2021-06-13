@@ -1,6 +1,6 @@
 Settings, like [if](Conditional%20Settings), execute JavaScript code, the time, when they are handled.
 
-The following example, runs a `npm install` on [startup](https://github.com/egodigital/vscode-powertools/wiki/Startups), only if `node_modules` folder does not exist.
+The following example, runs a `npm install` on [startup](https://github.com/egomobile/vscode-powertools/wiki/Startups), only if `node_modules` folder does not exist.
 
 ```json
 {
@@ -20,7 +20,7 @@ Keep in mind: Any code needs to be executed synchronously and does NOT support a
 
 ## onCreated and onDestroyed
 
-For settings like [apps](https://github.com/egodigital/vscode-powertools/wiki/Apps), [buttons](https://github.com/egodigital/vscode-powertools/wiki/Buttons), [commands](https://github.com/egodigital/vscode-powertools/wiki/Commands), [events](https://github.com/egodigital/vscode-powertools/wiki/Events) and [jobs](https://github.com/egodigital/vscode-powertools/wiki/Jobs), you can define the `onCreated` and/or `onDestroyed` settings, which execute code, after an item has been created or destroyed:
+For settings like [apps](https://github.com/egomobile/vscode-powertools/wiki/Apps), [buttons](https://github.com/egomobile/vscode-powertools/wiki/Buttons), [commands](https://github.com/egomobile/vscode-powertools/wiki/Commands), [events](https://github.com/egomobile/vscode-powertools/wiki/Events) and [jobs](https://github.com/egomobile/vscode-powertools/wiki/Jobs), you can define the `onCreated` and/or `onDestroyed` settings, which execute code, after an item has been created or destroyed:
 
 ```json
 {
@@ -78,7 +78,7 @@ That event is available for [buttons](Buttons) and [command buttons](Commands#bu
 }
 ```
 
-The event provides an additional [value](Values), called `button`, which can be accessed via [$v](#v) and implements the [CodeButton](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.codebutton.html) interface.
+The event provides an additional [value](Values), called `button`, which can be accessed via [$v](#v) and implements the [CodeButton](https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.codebutton.html) interface.
 
 ## Documentation
 
@@ -100,7 +100,7 @@ All available [values](Values) as key/value pair.
 
 #### $r( moduleId )
 
-Can (also) access any [module of that extension](https://github.com/egodigital/vscode-powertools/blob/master/package.json).
+Can (also) access any [module of that extension](https://github.com/egomobile/vscode-powertools/blob/master/package.json).
 
 ```javascript
 $r('moment')().format('YYYY-MM-DD') === '1979-09-05'

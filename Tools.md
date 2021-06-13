@@ -4,7 +4,7 @@ A set of useful and handy helpers.
 
 Executes a line of (JavaScript) code.
 
-![demo-tools1.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-tools1.gif)
+![demo-tools1.gif](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo-tools1.gif)
 
 Enter `$help` to open the list of available functions and modules.
 
@@ -383,7 +383,7 @@ $pwd(64)
 
 #### $r(id)
 
-Extended [require() function](https://nodejs.org/api/modules.html#modules_require), which also allows to access the [modules of that extension](https://github.com/egodigital/vscode-powertools/blob/master/package.json).
+Extended [require() function](https://nodejs.org/api/modules.html#modules_require), which also allows to access the [modules of that extension](https://github.com/egomobile/vscode-powertools/blob/master/package.json).
 
 ```javascript
 $r("moment").utc()
@@ -549,9 +549,9 @@ Name | Description | Example
 ---- | ----------- | -------
 `_` | [lodash](https://lodash.com/) | `_.isString(5979)`
 `$fs` | [fs-extra](https://github.com/jprichardson/node-fs-extra) | `$fs.existsSync("/path/to/something")`
-`$h` | [helpers](https://github.com/egodigital/vscode-powertools/blob/master/src/helpers.ts) | `$h.normalizeString("TM+MK")`
+`$h` | [helpers](https://github.com/egomobile/vscode-powertools/blob/master/src/helpers.ts) | `$h.normalizeString("TM+MK")`
 `$m` | [Moment.js](https://momentjs.com/) | `$m()`
-`$o` | [opn](https://www.npmjs.com/package/opn) | `$o("https://e-go-digital.com")`
+`$o` | [opn](https://www.npmjs.com/package/opn) | `$o("https://e-go-mobile.com")`
 `$vs` | [Visual Studio Code API](https://code.visualstudio.com/api/references/vscode-api) | `$vs.commands.getCommands`
 
 ### Key bindings
@@ -566,7 +566,7 @@ If you would like to define [key bindings](https://code.visualstudio.com/docs/ge
 
 Generates [TypeScript](https://www.typescriptlang.org/) code from JSON/JavaScript, TOML, XML/XSL or YAML (this command is only available, if you have an active, opened JSON/JavaScript, TOML, XML/XSL or YAML editor).
 
-![demo-tools3.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-tools3.gif)
+![demo-tools3.gif](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo-tools3.gif)
 
 **Keep in mind: JavaScript code will be executed and NOT parsed as JSON documents!**
 
@@ -590,7 +590,7 @@ If you would like to define [key bindings](https://code.visualstudio.com/docs/ge
 
 Manages TCP proxies.
 
-![demo-tools2.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-tools2.gif)
+![demo-tools2.gif](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo-tools2.gif)
 
 ### Key bindings
 

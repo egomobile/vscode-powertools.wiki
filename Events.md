@@ -24,7 +24,7 @@ For that example, create a `my_event.js` file in your `.vscode` folder and use t
 
 ```javascript
 exports.execute = async (args) => {
-    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.filechangeeventactionscriptarguments.html
+    // args => https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.filechangeeventactionscriptarguments.html
 
     const path = require('path');
 
@@ -42,7 +42,7 @@ exports.execute = async (args) => {
 };
 ```
 
-![demo-events.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-events.gif)
+![demo-events.gif](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo-events.gif)
 
 ### Settings
 
@@ -50,8 +50,8 @@ exports.execute = async (args) => {
 | ---- | ----------- | :-------: |
 | `if` | (JavaScript) Code that checks if event is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
 | `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
-| `onCreated` | The (JavaScript) code to executed after event has been created. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
-| `onDestroyed` | The (JavaScript) code to executed after event has been destroyed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
+| `onCreated` | The (JavaScript) code to executed after event has been created. s. [Executable Settings](https://github.com/egomobile/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
+| `onDestroyed` | The (JavaScript) code to executed after event has been destroyed. s. [Executable Settings](https://github.com/egomobile/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
 | `platforms` | A list of one or more platform IDs, where the event should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
 | `type` | The [type](#type). Current supports: `document.opened`, `file.changed`, `file.created`, `file.deleted`, `file.saved` and `file.willsave`. Default: all | no |
 
@@ -79,7 +79,7 @@ A document has been opened in the editor.
 
 ```javascript
 exports.execute = async (args) => {
-    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.documentopenedeventactionscriptarguments.html
+    // args => https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.documentopenedeventactionscriptarguments.html
 
     const path = require('path');
 
@@ -235,7 +235,7 @@ A file is going to be saved.
 
 ```javascript
 exports.execute = async (args) => {
-    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.filewillsaveeventactionscriptarguments.html
+    // args => https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.filewillsaveeventactionscriptarguments.html
 
     const path = require('path');
 

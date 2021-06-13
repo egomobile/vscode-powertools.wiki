@@ -10,7 +10,7 @@ Press `F1`, select `Power Tools: Scripts` and choose one of the following comman
 
 ## Demo
 
-![demo-scripts.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-scripts.gif)
+![demo-scripts.gif](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo-scripts.gif)
 
 ## Other languages
 
@@ -53,7 +53,7 @@ for (let workspaceName in $workspaces) {
     // or an array of it, if there are at least 2
     // workspaces with the same name
     // 
-    // s. https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.workspaceinfo.html
+    // s. https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.workspaceinfo.html
 }
 ```
 

@@ -23,7 +23,7 @@ For that example, create a `my_button.js` file in your `.vscode` folder and use 
 
 ```javascript
 exports.execute = async (args) => {
-    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.buttonactionscriptarguments.html
+    // args => https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.buttonactionscriptarguments.html
 
     // s. https://code.visualstudio.com/api/references/vscode-api
     const vscode = args.require('vscode');
@@ -34,7 +34,7 @@ exports.execute = async (args) => {
 };
 ```
 
-![demo-button.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-buttons.gif)
+![demo-button.gif](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo-buttons.gif)
 
 ## Settings
 
@@ -46,9 +46,9 @@ exports.execute = async (args) => {
 | `ifFile` | The regular expression, that checks if that button should be visible for an active editor or not. [Path separators](https://nodejs.org/api/path.html#path_path_sep) will always be converted to `/`, even in Windows. | no |
 | `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
 | `isRight` | Display button one the right side or not. Default: `(false)` | no |
-| `onCreated` | The (JavaScript) code to executed after button has been created. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
-| `onDestroyed` | The (JavaScript) code to executed after button has been destroyed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
-| `onEditorChanged` | The (JavaScript) code to executed after active editor has changed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oneditorchanged) | no |
+| `onCreated` | The (JavaScript) code to executed after button has been created. s. [Executable Settings](https://github.com/egomobile/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
+| `onDestroyed` | The (JavaScript) code to executed after button has been destroyed. s. [Executable Settings](https://github.com/egomobile/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
+| `onEditorChanged` | The (JavaScript) code to executed after active editor has changed. s. [Executable Settings](https://github.com/egomobile/vscode-powertools/wiki/Executable-Settings#oneditorchanged) | no |
 | `platforms` | A list of one or more platform IDs, where the button should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
 | `priority` | A (numeric) value that defines the priority, the button should be displayed with. | no |
 | `text`<sup>1</sup> <sup>2</sup> | The (display) text. | no |

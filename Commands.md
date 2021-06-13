@@ -21,7 +21,7 @@ For that example, create a `my_command.js` file in your `.vscode` folder and use
 
 ```javascript
 exports.execute = async (args) => {
-    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptarguments.html
+    // args => https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptarguments.html
 
     // s. https://code.visualstudio.com/api/references/vscode-api
     const vscode = args.require('vscode');
@@ -32,7 +32,7 @@ exports.execute = async (args) => {
 };
 ```
 
-![demo-commands.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-commands.gif)
+![demo-commands.gif](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo-commands.gif)
 
 ## Settings
 
@@ -46,8 +46,8 @@ exports.execute = async (args) => {
 | `ifFile` | The regular expression, that checks if that button should be visible for an active editor or not. [Path separators](https://nodejs.org/api/path.html#path_path_sep) will always be converted to `/`, even in Windows. | no |
 | `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
 | `name`<sup>1</sup> <sup>2</sup> | The (display) name for the GUI. | no |
-| `onCreated` | The (JavaScript) code to executed after command has been created. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
-| `onDestroyed` | The (JavaScript) code to executed after command has been destroyed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
+| `onCreated` | The (JavaScript) code to executed after command has been created. s. [Executable Settings](https://github.com/egomobile/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
+| `onDestroyed` | The (JavaScript) code to executed after command has been destroyed. s. [Executable Settings](https://github.com/egomobile/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
 | `options` | Options for the script. | no |
 | `platforms` | A list of one or more platform IDs, where the button should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
 | `script`<sup>1</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
@@ -61,7 +61,7 @@ exports.execute = async (args) => {
 | ---- | ----------- | :-------: |
 | `color`<sup>1</sup> | The RGB text color. | no |
 | `isRight` | Display button one the right side or not. Default: `(false)` | no |
-| `onEditorChanged` | The (JavaScript) code to executed after active editor has changed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oneditorchanged) | no |
+| `onEditorChanged` | The (JavaScript) code to executed after active editor has changed. s. [Executable Settings](https://github.com/egomobile/vscode-powertools/wiki/Executable-Settings#oneditorchanged) | no |
 | `priority` | A (numeric) value that defines the priority, the button should be displayed with. | no |
 | `text`<sup>1</sup> <sup>2</sup> | The (display) text. | no |
 | `tooltip`<sup>1</sup> | The tooltip text. | no |
@@ -75,7 +75,7 @@ If you want to make one or more commands available in an active editor, the file
 
 Choose `Execute Power Command` (or `Power Tools: Execute Power Command` from command palette) to execute a command.
 
-![File explorer and context menus](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-commands2.gif)
+![File explorer and context menus](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo-commands2.gif)
 
 For example, add the following entry to your `settings.json` inside your workspace's sub folder `.vscode`:
 
@@ -98,8 +98,8 @@ Then create a `my_command.js` file in the same directory and use the following s
 
 ```javascript
 exports.execute = async (args) => {
-    // args => (if file) https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptargumentsforfiles.html
-    //         (if folder) https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptargumentsforfolders.html
+    // args => (if file) https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptargumentsforfiles.html
+    //         (if folder) https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptargumentsforfolders.html
 
     // https://code.visualstudio.com/api/references/vscode-api
     const vscode = args.require('vscode');

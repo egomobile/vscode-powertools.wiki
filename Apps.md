@@ -14,7 +14,7 @@ To create a global app, press `F1`, select `Power Tools: Apps` and choose the co
 
 Then enter the name and description for your app and the extension will create a folder inside your user home directory (`${homeDir}/.vscode-powertools/.apps/${appName}`) with a boilerplate, with which you can start.
 
-![demo-apps1.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-apps1.gif)
+![demo-apps1.gif](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo-apps1.gif)
 
 The following files will be created:
 
@@ -37,7 +37,7 @@ If you want to share your app with others, you have to build a package from it.
 
 Press `F1`, select `Power Tools: Apps` and choose the command `Build App Package ...`.
 
-![demo-apps2.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-apps2.gif)
+![demo-apps2.gif](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo-apps2.gif)
 
 The extension will save your app to an `.ego-app` file.
 
@@ -45,7 +45,7 @@ The extension will save your app to an `.ego-app` file.
 
 Press `F1`, select `Power Tools: Apps` and choose the command `Install App ...` to install an app from an `.ego-app` package file.
 
-![demo-apps3.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-apps3.gif)
+![demo-apps3.gif](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo-apps3.gif)
 
 ## Workspace apps
 
@@ -76,7 +76,7 @@ For that example first create the `my_app.js` file in your `.vscode` folder and 
  * Is invoked on an event.
  */
 exports.onEvent = async (args) => {
-    // args => s. https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
+    // args => s. https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
 
     // s. https://code.visualstudio.com/api/references/vscode-api
     const vscode = args.require('vscode');
@@ -135,7 +135,7 @@ exports.onDispose = (args) => {
  * of the web view.
  */
 exports.getTitle = (args) => {
-    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
+    // args => https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
 
     return "My app";
 };
@@ -144,7 +144,7 @@ exports.getTitle = (args) => {
  * This returns the HTML code for the body.
  */
 exports.getHtml = (args) => {
-    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
+    // args => https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
 
     return args.renderFile(
         'my_app.ejs',
@@ -209,7 +209,7 @@ function ego_on_loaded() {
 
 Now you should be able to open the app by pressing `F1`, selecting `Power Tools: Apps` and choosing `Open App ...` command.
 
-![demo-apps4.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-apps4.gif)
+![demo-apps4.gif](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo-apps4.gif)
 
 ### Settings
 
@@ -220,8 +220,8 @@ Now you should be able to open the app by pressing `F1`, selecting `Power Tools:
 | `if` | (JavaScript) Code that checks if button is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
 | `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
 | `name`<sup>1</sup> | The (display) name of the app. | no |
-| `onCreated` | The (JavaScript) code to executed after app has been created. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
-| `onDestroyed` | The (JavaScript) code to executed after app has been destroyed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
+| `onCreated` | The (JavaScript) code to executed after app has been created. s. [Executable Settings](https://github.com/egomobile/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
+| `onDestroyed` | The (JavaScript) code to executed after app has been destroyed. s. [Executable Settings](https://github.com/egomobile/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
 | `options` | Options for the script, which will be available in all `options` properties of the 1st arguments of all known event methods, defined in `.js` file (code-behind). | no |
 | `platforms` | A list of one or more platform IDs, where the button should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
 | `script`<sup>1</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
@@ -246,7 +246,7 @@ Now you should be able to open the app by pressing `F1`, selecting `Power Tools:
 
 ### Web View
 
-s. [app.js](https://github.com/egodigital/vscode-powertools/blob/master/src/res/js/app.js)
+s. [app.js](https://github.com/egomobile/vscode-powertools/blob/master/src/res/js/app.js)
 
 #### Functions
 
@@ -286,11 +286,11 @@ To open a store, simply press `F1`, choose `Power Tools: Apps` and execute `Open
 
 ### Custom stores
 
-By default, a [default app store](https://egodigital.github.io/vscode-powertools/apps/store.json) is used.
+By default, a [default app store](https://egomobile.github.io/vscode-powertools/apps/store.json) is used.
 
 You can define an own, by pressing `F1` and choosing `Power Tools: Global Settings`.
 
-The JSON, that describes a store, uses the [AppStore interface](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appstore.html).
+The JSON, that describes a store, uses the [AppStore interface](https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.appstore.html).
 
 ## Key bindings
 

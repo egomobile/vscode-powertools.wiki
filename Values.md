@@ -32,7 +32,7 @@ Create a `my_button.js` file in your `.vscode` folder and use the following skel
 
 ```javascript
 exports.execute = async (args) => {
-    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.buttonactionscriptarguments.html
+    // args => https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.buttonactionscriptarguments.html
 
     // s. https://code.visualstudio.com/api/references/vscode-api
     const vscode = args.require('vscode');
@@ -45,7 +45,7 @@ exports.execute = async (args) => {
 };
 ```
 
-![demo-values.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-values.gif)
+![demo-values.gif](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo-values.gif)
 
 #### Global values
 
@@ -156,7 +156,7 @@ A script has the following skeleton:
 
 ```javascript
 exports.getValue = (args) => {
-    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.scriptvaluearguments.html
+    // args => https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.scriptvaluearguments.html
 
     return args.require('moment')()
         .format('YYYY-MM-DD HH:mm:ss');

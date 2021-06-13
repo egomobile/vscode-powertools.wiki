@@ -31,7 +31,7 @@ For that example first create the `my_vuetify_app.js` file in your `.vscode` fol
  * Is invoked on an event.
  */
 exports.onEvent = async (args) => {
-    // args => s. https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
+    // args => s. https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
 
     // s. https://code.visualstudio.com/api/references/vscode-api
     const vscode = args.require('vscode');
@@ -66,7 +66,7 @@ exports.onEvent = async (args) => {
  * of the web view.
  */
 exports.getTitle = (args) => {
-    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
+    // args => https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
 
     return "My Vuetify app";
 };
@@ -75,7 +75,7 @@ exports.getTitle = (args) => {
  * This returns the Vue content for the body.
  */
 exports.getHtml = (args) => {
-    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
+    // args => https://egomobile.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
 
     return args.readTextFile(
         __dirname + '/my_vuetify_app.vue'
@@ -168,7 +168,7 @@ Posts a command with (optional) data from the web view to the app (script).
 
 #### Functions
 
-s. [app.vuetify.js](https://github.com/egodigital/vscode-powertools/blob/master/src/res/js/app.vuetify.js)
+s. [app.vuetify.js](https://github.com/egomobile/vscode-powertools/blob/master/src/res/js/app.vuetify.js)
 
 ##### ego_is_nil( val )
 
