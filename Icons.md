@@ -4,7 +4,7 @@ GUI elements, like buttons or quick picks (item selectors), are able to parse an
 
 The format of an icon placeholder is: `$(ICON-NAME)`
 
-The example shows, how to create a button with [pencil](https://octicons.github.com/icon/pencil/) icon as prefix for its label:
+The example shows, how to create a button with [pencil](https://primer.style/octicons/pencil-16) icon as prefix for its label:
 
 ```json
 {
